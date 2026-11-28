@@ -379,7 +379,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   <div class="hero-media"><img id="heroImg" alt=""></div>
   <div class="hero-scales" id="heroScales" aria-hidden="true"></div>
   <div class="hero-content">
-    <a href="#contact" class="open-badge" id="openBadge"><i></i><b>Open to opportunities</b><span id="openText"></span></a>
     <div class="eyebrow" id="heroRole"></div>
     <h1 id="heroTitle"></h1>
     <p class="hero-sub" id="heroIntro"></p>
@@ -470,8 +469,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   const parts = C.shortName.split(" ");
   $("heroTitle").innerHTML = `<span class="line"><span>${esc(parts[0])}</span></span><span class="line"><span style="transition-delay:.12s"><em>${esc(parts.slice(1).join(" "))}</em></span></span>`;
   $("heroIntro").textContent = C.intro;
-  const openArea = C.availability.replace(/^open to opportunities( in)?\s*/i, "");
-  $("openText").textContent = openArea.charAt(0).toUpperCase() + openArea.slice(1);
   $("heroLoc").textContent = C.location;
 
   const mq = C.marquee.map(w => `<span>${esc(w)}</span><b>${scales()}</b>`).join("");
