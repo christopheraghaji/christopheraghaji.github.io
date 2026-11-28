@@ -379,6 +379,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   <div class="hero-media"><img id="heroImg" alt=""></div>
   <div class="hero-scales" id="heroScales" aria-hidden="true"></div>
   <div class="hero-content">
+    <div class="eyebrow" id="heroRole"></div>
     <h1 id="heroTitle"></h1>
     <p class="hero-sub" id="heroIntro"></p>
     <a href="#contact" class="btn hero-cta">Let's talk →</a>
@@ -463,6 +464,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   $("heroScales").innerHTML = scales();
   $("portraitSeal").innerHTML = scales();
   $("contactEmblem").innerHTML = scales();
+  if (C.heroTag) $("heroRole").innerHTML = scales() + `<span>${esc(C.heroTag)}</span>`; else $("heroRole").remove();
   const parts = C.shortName.split(" ");
   $("heroTitle").innerHTML = `<span class="line"><span>${esc(parts[0])}</span></span><span class="line"><span style="transition-delay:.12s"><em>${esc(parts.slice(1).join(" "))}</em></span></span>`;
   $("heroIntro").textContent = C.intro;

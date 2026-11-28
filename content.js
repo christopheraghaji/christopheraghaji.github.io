@@ -13,7 +13,8 @@ window.CONTENT = {
   name: "Christopher Onyedikachi Aghaji",
   shortName: "Christopher Aghaji",
   initials: "CA",
-  role: "Law Graduate · Bar Aspirant",   // used for the browser tab title only
+  role: "Law Graduate · Bar Aspirant",   // used for the browser tab title
+  heroTag: "Bar Aspirant",               // small gold line above your name at the top
   tagline: "Rigorous research. Clear drafting. Sound counsel.",
   intro:
     "Building a career in corporate, commercial and energy law — with rigorous research, clear drafting and sound judgment.",
@@ -25,7 +26,7 @@ window.CONTENT = {
   portraitImage: "assets/portrait.jpg",  // photo in the About section
 
   about: [
-    "I studied law at Enugu State University of Science and Technology (ESUT), graduating with a Second Class Upper Division. My final-year research examined how Nigerian law treats the abandonment and decommissioning of oil and gas installations — and who bears the environmental cost.",
+    "I studied law at Enugu State University of Science and Technology (ESUT), graduating with a Second Class Upper Division in the top 4% of my class. My final-year research examined how Nigerian law treats the abandonment and decommissioning of oil and gas installations — and who bears the environmental cost.",
     "Since graduating, I have worked with a law firm, a state revenue service and a range of specialist practices, learning to turn complex facts and rules into clear, practical answers.",
     "My aim is to become the kind of lawyer clients and colleagues rely on: thorough in research, precise in writing and steady under pressure."
   ],
@@ -90,7 +91,7 @@ window.CONTENT = {
   ],
 
   education: [
-    { period: "2019 – 2024", title: "Bachelor of Laws (LL.B)", org: "Enugu State University of Science and Technology (ESUT)", note: "Second Class Upper Division" }
+    { period: "2019 – 2024", title: "Bachelor of Laws (LL.B)", org: "Enugu State University of Science and Technology (ESUT)", note: "Second Class Upper Division — Top 4%" }
   ],
 
   certifications: [
