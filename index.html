@@ -379,7 +379,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   <div class="hero-media"><img id="heroImg" alt=""></div>
   <div class="hero-scales" id="heroScales" aria-hidden="true"></div>
   <div class="hero-content">
-    <div class="eyebrow" id="heroRole"></div>
     <h1 id="heroTitle"></h1>
     <p class="hero-sub" id="heroIntro"></p>
     <a href="#contact" class="btn hero-cta">Let's talk →</a>
@@ -393,9 +392,9 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
 <div class="marquee" aria-hidden="true"><div class="marquee-track" id="marquee"></div></div>
 
 <section id="about">
-  <div class="sec-head reveal"><h2 class="sec-title">About <em>me</em></h2><span class="sec-num">Profile</span></div>
+  <div class="sec-head reveal"><h2 class="sec-title">About <em>me</em></h2></div>
   <div class="about-grid">
-    <div class="portrait" id="portrait"><img id="portraitImg" alt=""><span class="portrait-tag" id="portraitTag"></span><span class="portrait-seal" id="portraitSeal" aria-hidden="true"></span></div>
+    <div class="portrait" id="portrait"><img id="portraitImg" alt=""><span class="portrait-seal" id="portraitSeal" aria-hidden="true"></span></div>
     <div>
       <div class="about-text" id="aboutText"></div>
       <div class="stats" id="stats"></div>
@@ -404,32 +403,32 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
 </section>
 
 <section id="focus" style="padding-top:0">
-  <div class="sec-head reveal"><h2 class="sec-title">Areas of <em>focus</em></h2><span class="sec-num">Practice</span></div>
+  <div class="sec-head reveal"><h2 class="sec-title">Areas of <em>focus</em></h2></div>
   <ul class="focus-list" id="focusList"></ul>
 </section>
 
 <section id="certification" style="padding-top:0">
-  <div class="sec-head reveal"><h2 class="sec-title">My <em>certifications</em></h2><span class="sec-num">Certification</span></div>
+  <div class="sec-head reveal"><h2 class="sec-title"><em>Certifications</em></h2></div>
   <div id="certs"></div>
 </section>
 
 <section id="research" style="padding-top:0">
-  <div class="sec-head reveal"><h2 class="sec-title">Research <em>& writing</em></h2><span class="sec-num">Work</span></div>
+  <div class="sec-head reveal"><h2 class="sec-title">Research <em>& writing</em></h2></div>
   <div class="research-grid" id="researchGrid"></div>
 </section>
 
 <section id="experience" style="padding-top:0">
-  <div class="sec-head reveal"><h2 class="sec-title">Experience</h2><span class="sec-num">Career</span></div>
+  <div class="sec-head reveal"><h2 class="sec-title">Experience</h2></div>
   <div class="timeline" id="timeline"><div class="timeline-progress" id="tProgress"></div></div>
 </section>
 
 <section id="leadership" style="padding-top:0">
-  <div class="sec-head reveal"><h2 class="sec-title">Leadership <em>& volunteering</em></h2><span class="sec-num">Service</span></div>
+  <div class="sec-head reveal"><h2 class="sec-title">Leadership <em>& volunteering</em></h2></div>
   <div class="lead-grid" id="leadGrid"></div>
 </section>
 
 <section id="education" style="padding-top:0">
-  <div class="sec-head reveal"><h2 class="sec-title">Education <em>& skills</em></h2><span class="sec-num">Foundation</span></div>
+  <div class="sec-head reveal"><h2 class="sec-title">Education <em>& skills</em></h2></div>
   <div class="two-col">
     <div id="edu"></div>
     <div id="skills"></div>
@@ -438,7 +437,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
 
 <section class="contact" id="contact">
   <div class="contact-emblem" id="contactEmblem" aria-hidden="true"></div>
-  <span class="sec-num">Contact</span>
   <h2 class="big-cta" id="cta"><span class="line"><span>Let's work</span></span><span class="line"><span style="--d:.15s"><em>together.</em></span></span></h2>
   <div><a class="mail" id="mail"></a></div>
   <div class="contact-links" id="contactLinks"></div>
@@ -465,7 +463,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   $("heroScales").innerHTML = scales();
   $("portraitSeal").innerHTML = scales();
   $("contactEmblem").innerHTML = scales();
-  $("heroRole").innerHTML = scales() + `<span>${esc(C.role)}</span>`;
   const parts = C.shortName.split(" ");
   $("heroTitle").innerHTML = `<span class="line"><span>${esc(parts[0])}</span></span><span class="line"><span style="transition-delay:.12s"><em>${esc(parts.slice(1).join(" "))}</em></span></span>`;
   $("heroIntro").textContent = C.intro;
@@ -475,7 +472,6 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
   $("marquee").innerHTML = mq + mq;
 
   $("portraitImg").src = C.portraitImage; $("portraitImg").alt = C.name;
-  $("portraitTag").textContent = C.location;
   $("aboutText").innerHTML = C.about.map(p => `<p class="reveal">${esc(p)}</p>`).join("");
   $("stats").innerHTML = C.stats.map(s => `<div class="stat reveal"><b>${s.prefix ? `<span class="pre">${esc(s.prefix)}</span>` : ""}<span class="count" data-to="${esc(s.value)}">${esc(s.value)}</span><span>${esc(s.suffix||"")}</span></b><small>${esc(s.label)}</small></div>`).join("");
 
