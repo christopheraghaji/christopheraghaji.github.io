@@ -485,7 +485,7 @@ footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:1rem;paddin
     <div class="cert reveal"><div class="cert-inner">
       <div class="badge">${c.badgeImage ? `<img src="${esc(c.badgeImage)}" alt="${esc(c.title)} badge">` : `<div><span>AI</span><small>${esc(c.issuer.toUpperCase())}</small></div>`}</div>
       <div>
-        <div class="issuer">${esc(c.issuer)} · ${esc(c.year)}</div>
+        <div class="issuer">${esc(c.issuer)}${c.year ? ` · ${esc(c.year)}` : ""}</div>
         <h3>${esc(c.title)}</h3>
         <div class="chips">${c.topics.map(t => `<span class="chip">${esc(t)}</span>`).join("")}</div>
       </div>

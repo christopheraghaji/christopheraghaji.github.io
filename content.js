@@ -34,7 +34,7 @@ window.CONTENT = {
   stats: [
     { value: "4", prefix: "Top ", suffix: "%", label: "of LL.B class" },
     { value: "6", prefix: "", suffix: "+", label: "Internships & externships" },
-    { value: "2", prefix: "", suffix: "", label: "AI certifications" },
+    { value: "4", prefix: "", suffix: "", label: "AI certifications" },
     { value: "3", prefix: "", suffix: "", label: "Languages spoken" }
   ],
 
@@ -111,6 +111,22 @@ window.CONTENT = {
       year: "2026",
       topics: ["How generative AI works", "Types of generative models", "Real-world applications", "Responsible use"],
       // Paste your Google Skills badge/certificate link between the quotes to show a "Verify" button:
+      credentialUrl: "",
+      badgeImage: ""
+    },
+    {
+      title: "AI Fluency: Framework and Foundations",
+      issuer: "Anthropic (Claude Academy)",
+      year: "",
+      topics: ["Working effectively with AI", "Delegation and description", "Discernment and diligence", "Responsible AI use"],
+      credentialUrl: "https://academy.claude.com/verify/0deb80ee76336438d2adfa69f7a27d2c",
+      badgeImage: ""
+    },
+    {
+      title: "Fundamentals of Machine Learning and Artificial Intelligence; Exploring AI Use Cases and Applications",
+      issuer: "AWS Skill Builder",
+      year: "",
+      topics: ["Machine learning fundamentals", "AI fundamentals", "AI use cases and applications"],
       credentialUrl: "",
       badgeImage: ""
     }
